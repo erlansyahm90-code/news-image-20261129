@@ -5,7 +5,9 @@ Fresh design for this edition ("REGION ATLAS"): a navy masthead spelling
 the date out in full, a UTC timeline strip marking six moments of the day,
 a stylised world map dotted with the places the news came from, and below
 it six sections in a 3 x 2 grid carrying 40 verified stories from 20+
-regions. Every story happened or was first reported on 29 November 2026.
+regions. Every story happened on 29 November 2026 (UTC day) or was first
+reported that day; election results announced that day count as the day's
+news. No story whose event predates 29 November is included.
 
 Output: a 1024x1024 PNG, well under the 1 MiB limit.
 """
@@ -39,13 +41,13 @@ WHITE = (255, 255, 255)
 # they wrap to at most two lines inside a section panel.
 SECTIONS = [
     ("WORLD", (155, 34, 38), [
-        ("MYANMAR", "Airstrikes kill 70+ in two days, children among dead"),
+        ("MYANMAR", "Airstrikes kill 70+, children among dead"),
         ("PAKISTAN", "Troops sent to Saudi Arabia after Houthi attacks"),
         ("YEMEN", "Houthis say they hit Saudi gas sites and Jeddah port"),
-        ("GULF", "Two tankers hit mines and catch fire in Strait of Hormuz"),
+        ("GULF", "Iran: two tankers hit mines, catch fire in Hormuz"),
         ("GREECE", "About 2,000 migrants reach Crete by boat since Friday"),
         ("UKRAINE", "Russian strikes kill 3; Moscow says 1,000+ drones downed"),
-        ("USA", "Aftershocks continue after M5.0 quake off Los Angeles"),
+        ("USA", "Aftershocks continue after Saturday's M5.0 LA quake"),
         ("ALBANIA", "Clashes in Tirana as protesters demand PM Rama resign"),
     ]),
     ("POLITICS", (29, 53, 87), [
@@ -57,26 +59,26 @@ SECTIONS = [
         ("THE HAGUE", "Duterte's ICC trial set to open over drug-war killings"),
         ("RUSSIA", "Kremlin says Europe is hindering Ukraine peace efforts"),
         ("AUSTRALIA", "Coalition wins Victoria, ending 12 years of Labor rule"),
+        ("ECUADOR", "Local elections draw 80%+ turnout despite floods"),
     ]),
     ("ECONOMY", (45, 106, 79), [
         ("OPEC+", "Meeting ends with no 2027 output targets disclosed"),
         ("IRAN", "Rial hits record low, past 3 million to the dollar"),
-        ("FRANCE", "Economy slips into recession as elections loom"),
+        ("COSTA RICA", "Tourism sheds 18,816 jobs in a year as dollar sinks"),
         ("USA", "Wall Street posts best week since April; Nvidia up 19.9%"),
         ("USA", "SpaceX–Tesla merger nearing, Wall Street Journal reports"),
-        ("INDIA", "Lok Sabha seats to rise 50% in delimitation shake-up"),
+        ("BRAZIL", "Lula seeks investment above 20% of GDP"),
     ]),
     ("TECHNOLOGY", (90, 60, 140), [
         ("IRAN", "‘Used Starlink’ in attacks on US forces, report says; SpaceX denies"),
-        ("BELGIUM", "Google halts AI data-centre build in permit row"),
-        ("UK", "Biggest-spending department confirms cyberattack"),
+        ("BRAZIL", "Innospace Sebit rocket aces test flight from Brazil"),
+        ("USA", "Amazon to sell Trainium AI chips direct, Bloomberg says"),
         ("USA", "Nvidia chief Huang heads to Congress; White House plays down risk"),
         ("INDIA", "Opposition protests Meta over content curbs"),
         ("JAPAN", "Residents push back on data centres near homes"),
     ]),
     ("CULTURE", (176, 92, 8), [
         ("USA", "Beach Boys co-founder Mike Love dies aged 85"),
-        ("USA", "Macy's 100th parade finally marches after weather delay"),
         ("AUSTRALIA", "Harry Styles fan hurt in balcony fall at Melbourne show"),
         ("AUSTRALIA", "Bondi Beach shooting hero wins top bravery honour"),
         ("CHILE", "14 French athletes arrested over Atacama site damage"),
@@ -95,28 +97,30 @@ SECTIONS = [
 # Six moments of the day, times in UTC as the wire services stamped them.
 # level 0/1 staggers the captions over two rows so none collide.
 TIMELINE = [
-    ("02:28", "Google halts data centre", 0),
     ("05:50", "Mike Love dies, aged 85", 1),
     ("09:09", "Swiss ease arms exports", 0),
     ("12:36", "2,000 migrants reach Crete", 1),
     ("16:25", "Houthis target Jeddah port", 0),
     ("18:55", "France win Nations title", 1),
+    ("22:00", "Ecuador polls close, 80% turnout", 0),
 ]
 
 # Places the news came from: (longitude, latitude).
 PLACES = [
-    (-3, 40), (-1, 52), (8, 47), (4.5, 50.5), (2, 47), (32, 49),
+    (-3, 40), (-1, 52), (8, 47), (2, 47), (32, 49),
     (37, 55), (24, 38), (20, 41), (35, 31), (45, 25), (53, 32),
     (70, 30), (96, 21), (78, 21), (121, 23.5), (138, 37), (122, 13),
     (145, -38), (-70, -30), (-100, 38), (51, 25),
+    (-44, -2), (-78, -1), (-84, 10),
 ]
 
-REGIONS_LINE = ("SPAIN · UK · FRANCE · SWITZERLAND · BELGIUM · GREECE · ALBANIA · "
+REGIONS_LINE = ("SPAIN · UK · FRANCE · SWITZERLAND · GREECE · ALBANIA · "
                 "UKRAINE · RUSSIA · ISRAEL · SAUDI ARABIA · IRAN · PAKISTAN · INDIA · "
-                "MYANMAR · TAIWAN · JAPAN · PHILIPPINES · AUSTRALIA · CHILE · USA · QATAR")
+                "MYANMAR · TAIWAN · JAPAN · PHILIPPINES · AUSTRALIA · CHILE · ECUADOR · "
+                "BRAZIL · COSTA RICA · USA · QATAR")
 
 FOOTER = ("Sources: Reuters  •  AP  •  BBC  •  Al Jazeera  •  The Guardian  —  "
-          "All 40 stories verified as happening or first reported on 29 November 2026")
+          "40 stories from Sunday 29 November 2026")
 
 # Simplified continent outlines, as (longitude, latitude) points.
 CONTINENTS = [
@@ -208,8 +212,8 @@ def draw_masthead(draw):
     draw.rounded_rectangle([W - 24 - bw, 42, W - 24, 78], radius=6,
                            outline=GOLD, width=2)
     draw.text((W - 24 - bw + 14, 52), badge, font=F_BADGE, fill=GOLD)
-    draw.text((24, 82), "40 verified stories  •  6 sections  •  every story first "
-              "reported on this day", font=F_SUB, fill=(205, 210, 222))
+    draw.text((24, 82), "40 verified stories  •  6 sections  •  news of "
+              "Sunday 29 November 2026", font=F_SUB, fill=(205, 210, 222))
 
 
 def draw_timeline(draw):
