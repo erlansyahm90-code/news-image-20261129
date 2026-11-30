@@ -97,7 +97,7 @@ SECTIONS = [
 # Six moments of the day, times in UTC as the wire services stamped them.
 # level 0/1 staggers the captions over two rows so none collide.
 TIMELINE = [
-    ("01:16", "Mike Love dies, aged 85", 1),
+    ("05:50", "Mike Love dies, aged 85", 1),
     ("14:09", "Swiss ease arms exports", 1),
     ("17:36", "Migrants reach Crete", 0),
     ("18:55", "France win title", 1),

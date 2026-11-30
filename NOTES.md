@@ -19,8 +19,16 @@ Fri 27 Nov, first reported 28 Nov); India–Meta protest (protest Sat 28 Nov,
 underlying lawsuit 25 Nov); Japan data centres (Reuters article 25 Nov);
 Harry Styles fan fall (Sat 28 Nov 23:00 AEDT). Also corrected: the Myanmar
 label (the strikes were 26 & 28 Nov; the toll rising past 70 is the 29 Nov
-news), Spain's final seat count (PP 132, PSOE 116, Vox 52), and the UTC
-timeline times (true UTC, not publication times in other zones).
+news), Spain's final seat count (PP 132, PSOE 116, Vox 52), and the
+timeline times converted to UTC.
+
+Fix round 3 (30 Nov, final gate): the 01:16 timeline tick for Mike Love
+was the Malibu emergency-dispatch call time, not a time of death — it was
+replaced with 05:50 UTC, the BBC's first report of the death. Two BBC
+source times in these notes were also corrected from EST to UTC (Houthis
+21:25, Crete 17:36), and the Duterte citation now names the 29 Nov
+previews that demonstrably ran. After this round the gate verified 40/40
+stories.
 
 ## WORLD (8)
 
@@ -35,14 +43,14 @@ timeline times (true UTC, not publication times in other zones).
    says"); AP, 29 Nov 2026 ("Pakistan will send troops to Saudi Arabia to
    strengthen defenses after Houthi attacks").
 3. **Yemen — Houthis say they hit Saudi gas sites and Jeddah port.**
-   BBC, 29 Nov 2026 16:25 ("Houthis say they targeted Saudi gas facilities
+   BBC, 29 Nov 2026 21:25 UTC ("Houthis say they targeted Saudi gas facilities
    and port of Jeddah").
 4. **Gulf — Iran says two tankers hit mines, catch fire in Hormuz.**
    Anadolu Agency / Al Jazeera live blog, 29 Nov 2026 ("Iran says 2
    'violating' oil tankers hit sea mines, catch fire in Strait of Hormuz").
    Attribution is Iran's claim, as the wires reported it.
 5. **Greece — About 2,000 migrants reach Crete by boat since Friday.**
-   BBC, 29 Nov 2026 12:36 ("About 2,000 migrants arrive in Crete by boat
+   BBC, 29 Nov 2026 17:36 UTC ("About 2,000 migrants arrive in Crete by boat
    since Friday, Greek officials say"); Al Jazeera, 29 Nov 2026
    ("Rescuers save over 1,000 refugees and migrants off Greece's Crete").
 6. **Ukraine — Russian strikes kill 3; Moscow says 1,000+ drones downed.**
@@ -89,9 +97,10 @@ timeline times (true UTC, not publication times in other zones).
     rules"); AP, 29 Nov 2026 ("Swiss voters approve easing arms export
     rules for Western partners").
 14. **The Hague — Duterte's ICC trial set to open over drug-war killings.**
-    The Guardian / BBC, 29 Nov 2026 ("Rodrigo Duterte's ICC trial to begin
-    with former Philippine president facing crimes against humanity
-    charges"; trial opens Monday 30 Nov, reported 29 Nov).
+    The trial opens Monday 30 Nov, with the former Philippine president
+    facing crimes against humanity charges; it was previewed on 29 Nov
+    (tml.news, published 29 Nov 12:49 UTC; DZRH explainers, 29 Nov). The
+    label says "set to open" — future wording, as reported.
 15. **Russia — Kremlin says Europe is hindering Ukraine peace efforts.**
     Reuters, 29 Nov 2026 ("Kremlin says Europe hindering Ukraine peace
     prospects", Peskov speaking Sunday).
@@ -180,7 +189,12 @@ timeline times (true UTC, not publication times in other zones).
 30. **USA — Beach Boys co-founder Mike Love dies aged 85.**
     BBC, 29 Nov 2026 05:50 ("The Beach Boys co-founder Mike Love dies aged
     85"); AP, 29 Nov 2026 ("The death of Mike Love of the Beach Boys brings
-    tributes and sorrow").
+    tributes and sorrow"). He died Saturday evening 28 Nov in Malibu; the
+    death was first reported on 29 Nov, and the timeline tick (05:50) is
+    the BBC's first report — the same first-report convention as the Swiss
+    and Crete ticks. (An earlier draft ticked 01:16 UTC, the Malibu
+    emergency-dispatch call time; gate round 3 removed it — no source
+    gives a time of death.)
 31. **South Korea — Lim Young-woong's 'IM HERO 2' passes 1.7B Melon streams.**
     StarNews Korea / TopStarNews, 29 Nov 2026: as of 29 Nov, the second
     album "IM HERO 2" passed 1.7 billion cumulative streams on Melon, the
