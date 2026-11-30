@@ -4,7 +4,7 @@
 Fresh design for this edition ("REGION ATLAS"): a navy masthead spelling
 the date out in full, a UTC timeline strip marking six moments of the day,
 a stylised world map dotted with the places the news came from, and below
-it six sections in a 3 x 2 grid carrying 40 verified stories from 20+
+it six sections in a 3 x 2 grid carrying 40 stories from 20+
 regions. Every story happened on 29 November 2026 (UTC day) or was first
 reported that day; election results announced that day count as the day's
 news. No story whose event predates 29 November is included.
@@ -41,7 +41,7 @@ WHITE = (255, 255, 255)
 # they wrap to at most two lines inside a section panel.
 SECTIONS = [
     ("WORLD", (155, 34, 38), [
-        ("MYANMAR", "Airstrikes kill 70+, children among dead"),
+        ("MYANMAR", "Air-raid toll rises past 70"),
         ("PAKISTAN", "Troops sent to Saudi Arabia after Houthi attacks"),
         ("YEMEN", "Houthis say they hit Saudi gas sites and Jeddah port"),
         ("GULF", "Iran: two tankers hit mines, catch fire in Hormuz"),
@@ -51,21 +51,21 @@ SECTIONS = [
         ("ALBANIA", "Clashes in Tirana as protesters demand PM Rama resign"),
     ]),
     ("POLITICS", (29, 53, 87), [
-        ("SPAIN", "PP wins 134 seats, Vox 53; Sánchez concedes defeat"),
+        ("SPAIN", "PP wins 132 seats, Vox 52; Sánchez concedes defeat"),
         ("ISRAEL", "Netanyahu–Eisenkot unity talks end with no agreement"),
         ("TAIWAN", "Ruling DPP wins 10 of 22 in local polls; KMT keeps Taipei"),
         ("TAIWAN", "Voters scrap nuclear-free policy, reopen nuclear door"),
         ("SWITZERLAND", "Voters ease strict arms export rules"),
         ("THE HAGUE", "Duterte's ICC trial set to open over drug-war killings"),
         ("RUSSIA", "Kremlin says Europe is hindering Ukraine peace efforts"),
-        ("AUSTRALIA", "Coalition wins Victoria, ending 12 years of Labor rule"),
+        ("PHILIPPINES", "Philippines challenges Chinese survey ship in EEZ"),
         ("ECUADOR", "Local elections draw 80%+ turnout despite floods"),
     ]),
     ("ECONOMY", (45, 106, 79), [
         ("OPEC+", "Meeting ends with no 2027 output targets disclosed"),
         ("IRAN", "Rial hits record low, past 3 million to the dollar"),
         ("COSTA RICA", "Tourism sheds 18,816 jobs in a year as dollar sinks"),
-        ("USA", "Wall Street posts best week since April; Nvidia up 19.9%"),
+        ("SOUTH KOREA", "SK sets 100-firm, 100tn-won K-AI goal"),
         ("USA", "SpaceX–Tesla merger nearing, Wall Street Journal reports"),
         ("BRAZIL", "Lula seeks investment above 20% of GDP"),
     ]),
@@ -74,12 +74,12 @@ SECTIONS = [
         ("BRAZIL", "Innospace Sebit rocket aces test flight from Brazil"),
         ("USA", "Amazon to sell Trainium AI chips direct, Bloomberg says"),
         ("USA", "Nvidia chief Huang heads to Congress; White House plays down risk"),
-        ("INDIA", "Opposition protests Meta over content curbs"),
-        ("JAPAN", "Residents push back on data centres near homes"),
+        ("INDIA", "Cars24 unveils 32 AI systems at Delhi summit"),
+        ("USA", "Qure.ai launches agentic qTrack at RSNA"),
     ]),
     ("CULTURE", (176, 92, 8), [
         ("USA", "Beach Boys co-founder Mike Love dies aged 85"),
-        ("AUSTRALIA", "Harry Styles fan hurt in balcony fall at Melbourne show"),
+        ("SOUTH KOREA", "Lim Young-woong’s ‘IM HERO 2’ passes 1.7B Melon streams"),
         ("AUSTRALIA", "Bondi Beach shooting hero wins top bravery honour"),
         ("CHILE", "14 French athletes arrested over Atacama site damage"),
         ("USA", "‘Hunger Games’ tops Thanksgiving box office; Disney's ‘Hexed’ slow"),
@@ -97,27 +97,27 @@ SECTIONS = [
 # Six moments of the day, times in UTC as the wire services stamped them.
 # level 0/1 staggers the captions over two rows so none collide.
 TIMELINE = [
-    ("05:50", "Mike Love dies, aged 85", 1),
-    ("09:09", "Swiss ease arms exports", 0),
-    ("12:36", "2,000 migrants reach Crete", 1),
-    ("16:25", "Houthis target Jeddah port", 0),
-    ("18:55", "France win Nations title", 1),
-    ("22:00", "Ecuador polls close, 80% turnout", 0),
+    ("01:16", "Mike Love dies, aged 85", 1),
+    ("14:09", "Swiss ease arms exports", 1),
+    ("17:36", "Migrants reach Crete", 0),
+    ("18:55", "France win title", 1),
+    ("21:25", "Houthis hit Jeddah port", 0),
+    ("22:00", "Ecuador polls close", 1),
 ]
 
 # Places the news came from: (longitude, latitude).
 PLACES = [
     (-3, 40), (-1, 52), (8, 47), (2, 47), (32, 49),
     (37, 55), (24, 38), (20, 41), (35, 31), (45, 25), (53, 32),
-    (70, 30), (96, 21), (78, 21), (121, 23.5), (138, 37), (122, 13),
+    (70, 30), (96, 21), (78, 21), (121, 23.5), (127, 37), (122, 13),
     (145, -38), (-70, -30), (-100, 38), (51, 25),
-    (-44, -2), (-78, -1), (-84, 10),
+    (-44, -2), (-78, -1), (-84, 10), (5, 52),
 ]
 
 REGIONS_LINE = ("SPAIN · UK · FRANCE · SWITZERLAND · GREECE · ALBANIA · "
                 "UKRAINE · RUSSIA · ISRAEL · SAUDI ARABIA · IRAN · PAKISTAN · INDIA · "
-                "MYANMAR · TAIWAN · JAPAN · PHILIPPINES · AUSTRALIA · CHILE · ECUADOR · "
-                "BRAZIL · COSTA RICA · USA · QATAR")
+                "MYANMAR · TAIWAN · SOUTH KOREA · PHILIPPINES · AUSTRALIA · CHILE · ECUADOR · "
+                "BRAZIL · COSTA RICA · USA · QATAR · THE GULF · NETHERLANDS")
 
 FOOTER = ("Sources: Reuters  •  AP  •  BBC  •  Al Jazeera  •  The Guardian  —  "
           "40 stories from Sunday 29 November 2026")
@@ -212,7 +212,7 @@ def draw_masthead(draw):
     draw.rounded_rectangle([W - 24 - bw, 42, W - 24, 78], radius=6,
                            outline=GOLD, width=2)
     draw.text((W - 24 - bw + 14, 52), badge, font=F_BADGE, fill=GOLD)
-    draw.text((24, 82), "40 verified stories  •  6 sections  •  news of "
+    draw.text((24, 82), "40 stories  •  6 sections  •  news of "
               "Sunday 29 November 2026", font=F_SUB, fill=(205, 210, 222))
 
 
@@ -231,7 +231,10 @@ def draw_timeline(draw):
         draw.ellipse([x - 5, line_y - 5, x + 5, line_y + 5], fill=DOT,
                      outline=WHITE, width=1)
         tw = draw.textlength(time_s, font=F_TIME)
-        draw.text((x - tw / 2, line_y - 17), time_s, font=F_TIME, fill=DOT)
+        # stagger time labels by level too, so close-together moments
+        # (21:25 and 22:00) do not print on top of each other
+        ty = line_y - 17 if level == 1 else line_y - 30
+        draw.text((x - tw / 2, ty), time_s, font=F_TIME, fill=DOT)
         cw = draw.textlength(caption, font=F_TLABEL)
         cy = line_y + 8 + level * 14
         draw.text((x - cw / 2, cy), caption, font=F_TLABEL, fill=INK)

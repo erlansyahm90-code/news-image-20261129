@@ -1,23 +1,35 @@
-# NOTES — Sunday 29 November 2026: 40 verified stories
+# NOTES — Sunday 29 November 2026: 40 stories
 
 Every story below happened on **Sunday 29 November 2026** (UTC day) or was
 first reported that day. Election results announced on 29 Nov for votes
 cast 28 Nov count as the day's news (the result is the news). Nothing
 invented, nothing speculative, nothing whose event predates 29 Nov 2026.
 
-Stories removed in the 30 Nov fix round (wrong date, found by the quality
+Stories removed in the 30 Nov fix round 1 (wrong date, found by the quality
 gate + full re-check): Google halts Belgian AI data centre (event 26 Nov);
 Macy's 100th parade (marched Sat 28 Nov); UK DWP cyberattack confirmation
 (Sat 28 Nov); France slips into recession (INSEE data Fri 27 Nov); India
 Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
 29 Nov story verified below.
 
+Fix round 2 (30 Nov, second full re-check): five more stories whose events
+predated 29 Nov were replaced — Victoria state election (result declared
+Sat 28 Nov evening AEDT); Wall Street's best week (the trading week ended
+Fri 27 Nov, first reported 28 Nov); India–Meta protest (protest Sat 28 Nov,
+underlying lawsuit 25 Nov); Japan data centres (Reuters article 25 Nov);
+Harry Styles fan fall (Sat 28 Nov 23:00 AEDT). Also corrected: the Myanmar
+label (the strikes were 26 & 28 Nov; the toll rising past 70 is the 29 Nov
+news), Spain's final seat count (PP 132, PSOE 116, Vox 52), and the UTC
+timeline times (true UTC, not publication times in other zones).
+
 ## WORLD (8)
 
-1. **Myanmar — Airstrikes kill 70+, children among dead.**
+1. **Myanmar — Air-raid toll rises past 70.**
    AP, 29 Nov 2026 ("Airstrikes in Myanmar kill more than 70 people,
    opposition groups say"); Al Jazeera, 29 Nov 2026 ("Myanmar air raids
-   kill at least 70 civilians, including children"). Toll reported 29 Nov.
+   kill at least 70 civilians, including children"). The strikes
+   themselves were 26 & 28 Nov; the toll rising past 70 is what was
+   reported 29 Nov, and the label says exactly that.
 2. **Pakistan — Troops sent to Saudi Arabia after Houthi attacks.**
    Reuters, 29 Nov 2026 ("Pakistan deploys troops in Saudi Arabia, army
    says"); AP, 29 Nov 2026 ("Pakistan will send troops to Saudi Arabia to
@@ -50,11 +62,13 @@ Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
 
 ## POLITICS (9)
 
-9. **Spain — PP wins 134 seats, Vox 53; Sánchez concedes defeat.**
-   Reuters, 29 Nov 2026 ("Spain's PM Sanchez concedes defeat in election,
-   EFE reports": PP 134, Socialists 115, Vox 53, ~92% counted); AP, 29 Nov
-   2026 7:45 pm EST ("Conservative and far-right parties win Spain's
-   national election, defeating Sánchez").
+9. **Spain — PP wins 132 seats, Vox 52; Sánchez concedes defeat.**
+   Final count at ~99.8%+ counted (AP / BBC, 29 Nov 2026): PP 132,
+   PSOE 116, Vox 52. Reuters, 29 Nov 2026 ("Spain's PM Sanchez concedes
+   defeat in election, EFE reports"); AP, 29 Nov 2026 7:45 pm EST
+   ("Conservative and far-right parties win Spain's national election,
+   defeating Sánchez"). An earlier 134 figure folded in coalition-partner
+   seats (PP-Catalonia, UPN-PP) and was superseded by the final count.
 10. **Israel — Netanyahu–Eisenkot unity talks end with no agreement.**
     AP, 29 Nov 2026 2:48 pm EST ("Israel unity government prospect fizzles
     as Netanyahu-Eisenkot talks end without agreement"); BBC, 29 Nov 2026
@@ -81,10 +95,15 @@ Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
 15. **Russia — Kremlin says Europe is hindering Ukraine peace efforts.**
     Reuters, 29 Nov 2026 ("Kremlin says Europe hindering Ukraine peace
     prospects", Peskov speaking Sunday).
-16. **Australia — Coalition wins Victoria, ending 12 years of Labor rule.**
-    The Guardian, 29 Nov 2026 ("The Coalition won the Victorian state
-    election, ending 12 years of Labor administration"). Votes cast 28 Nov,
-    result declared 29 Nov.
+16. **Philippines — Philippines challenges Chinese survey ship in EEZ.**
+    Reuters, Manila, 29 Nov 2026: the Philippine Coast Guard said on
+    Sunday 29 Nov that China had conducted illegal marine research inside
+    the Philippine EEZ off Ilocos Norte; a PCG aircraft deployed Saturday
+    challenged the research vessel Tan Suo Er Hao ~49 nautical miles NW of
+    Burgos; the vessel had entered the EEZ on 26 Nov from Sanya, and the
+    DFA confirmed no research application had been filed. The 29 Nov PCG
+    accusation is the news event. REPLACES the Victoria state election
+    story (wrong date: result declared Sat 28 Nov evening AEDT).
 17. **Ecuador — Local elections draw 80%+ turnout despite floods.**
     National Electoral Council (CNE) closing report, 29 Nov 2026 (voting
     ended 5 p.m. Sunday 29 Nov Quito time; turnout over 80%; 34 polling
@@ -106,10 +125,14 @@ Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
     Restaurants Lost 18,816 Jobs in a Year as the Dollar Sank"; hotel
     chamber warns early 2027 decides closures). REPLACES the France
     recession story (wrong date: INSEE data released Fri 27 Nov).
-21. **USA — Wall Street posts best week since April; Nvidia up 19.9%.**
-    Market Paper weekend edition, 29 Nov 2026 (S&P 500 +5.60% to 7,297.49
-    in the week to 27 Nov, best week since April 2025; Nvidia +19.88% after
-    Jensen Huang's return as CEO).
+21. **South Korea — SK sets 100-firm, 100tn-won K-AI goal.**
+    Yonhap Infomax / Seoul Economic Daily, 29 Nov 2026: SK's AI Committee
+    said it will grow the K-AI Alliance to 100 member companies with a
+    combined corporate value of 100 trillion won; the target was set at
+    Seoul Meetup 2026 (27 Nov, Walkerhill Hotel); the alliance currently
+    has 54 members and was launched in Feb 2023 with 7. REPLACES the Wall
+    Street best-week story (wrong date: the trading week ended Fri 27 Nov
+    and was first reported 28 Nov).
 22. **USA — SpaceX–Tesla merger nearing, Wall Street Journal reports.**
     Wall Street Journal via Stocktwits, 29 Nov 2026 ("SpaceX and Tesla are
     getting closer to striking a deal ... largest corporate tie-up").
@@ -137,12 +160,20 @@ Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
 27. **USA — Nvidia chief Huang heads to Congress; White House plays down risk.**
     AP, 29 Nov 2026 ("White House downplays security risk of Jensen Huang's
     affair as the Nvidia CEO heads to Capitol Hill").
-28. **India — Opposition protests Meta over content curbs.**
-    Al Jazeera, 29 Nov 2026 ("Why is India's main opposition party
-    protesting against Meta?").
-29. **Japan — Residents push back on data centres near homes.**
-    Reuters podcast, 29 Nov 2026 ("Residents in Japan fight back against
-    data centers being built meters from their homes").
+28. **India — Cars24 unveils 32 AI systems at Delhi summit.**
+    Storyboard18, 29 Nov 2026: Cars24 and Deployment Inc unveiled 32 AI
+    systems at Frontier '26 in New Delhi on 29 Nov (8 consumer,
+    18 enterprise, 6 vertical launches); the Phoenix platform handles
+    ~4,000 queries/day; the in-house CRM Leadverse replaced Salesforce,
+    saving ~$128,000/yr in the UAE. REPLACES the India–Meta protest story
+    (wrong date: protest Sat 28 Nov, underlying lawsuit 25 Nov).
+29. **USA — Qure.ai launches agentic qTrack at RSNA.**
+    PR Newswire, Chicago, 29 Nov 2026 22:15 UTC: Qure.ai launched its
+    next-generation qTrack agentic care platform at RSNA 2026; 40
+    FDA-cleared findings; deployments across 250+ US hospitals; Qure.ai
+    also acquired Dedomena's imaging data (30M+ images from 24 countries).
+    REPLACES the Japan data-centres story (wrong date: Reuters article
+    25 Nov).
 
 ## CULTURE (5)
 
@@ -150,9 +181,12 @@ Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
     BBC, 29 Nov 2026 05:50 ("The Beach Boys co-founder Mike Love dies aged
     85"); AP, 29 Nov 2026 ("The death of Mike Love of the Beach Boys brings
     tributes and sorrow").
-31. **Australia — Harry Styles fan hurt in balcony fall at Melbourne show.**
-    BBC, 29 Nov 2026 16:00 ("Harry Styles fan injured after falling from
-    balcony at concert", Melbourne).
+31. **South Korea — Lim Young-woong's 'IM HERO 2' passes 1.7B Melon streams.**
+    StarNews Korea / TopStarNews, 29 Nov 2026: as of 29 Nov, the second
+    album "IM HERO 2" passed 1.7 billion cumulative streams on Melon, the
+    highest cumulative total in Melon history (earlier milestones: 1.5B on
+    12 Aug, 1.6B at the end of September). REPLACES the Harry Styles story
+    (wrong date: the balcony fall was Sat 28 Nov 23:00 AEDT).
 32. **Australia — Bondi Beach shooting hero wins top bravery honour.**
     Reuters, 29 Nov 2026 ("Bondi Beach attack hero receives Australia's
     highest bravery award"; Ahmed Al-Ahmed awarded the Cross of Valour on
@@ -187,9 +221,9 @@ Lok Sabha +50% (Cabinet approval Fri 27 Nov). Each was replaced by a
     Saturday night US time, announced 29 Nov UTC (Shams Charania, 29 Nov
     2026); Adam Caporn interim coach.
 
-## Regions covered (24)
+## Regions covered (26)
 
 Spain, UK, France, Switzerland, Greece, Albania, Ukraine, Russia,
-Israel, Saudi Arabia, Iran, Pakistan, India, Myanmar, Taiwan, Japan,
+Israel, Saudi Arabia, Iran, Pakistan, India, Myanmar, Taiwan, South Korea,
 Philippines, Australia, Chile, Ecuador, Brazil, Costa Rica, USA, Qatar,
 the Gulf, the Netherlands (The Hague).
